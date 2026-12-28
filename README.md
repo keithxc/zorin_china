@@ -114,3 +114,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/mast
 ### qq
 
 <https://im.qq.com/linuxqq/index.shtml>
+
+## License
+
+**GNU GPL-3.0 + No Claude (`LicenseRef-GPL-3.0-No-Claude`)**. See [LICENSE](LICENSE) for full terms and the No Claude exclusion, and [COPYING](COPYING) for the unmodified verbatim GNU General Public License v3.0 text.
